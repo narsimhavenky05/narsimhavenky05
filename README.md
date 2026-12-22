@@ -11,7 +11,7 @@ I started with a 512-byte boot sector. My first visible result was `Hello from s
 - **Display** — Call C from assembly and write text directly to VGA memory.
 - **Scheduling** — Save the running task’s CPU state and resume another task on interrupt return.
 
-[Explore snarOS →](https://github.com/narsimhavenky05?tab=repositories&q=snarOS) &nbsp; · &nbsp; [All repositories](https://github.com/narsimhavenky05?tab=repositories) &nbsp; · [Explore snarOS website →](https://snaros.com/)
+[Explore snarOS repositories→](https://github.com/narsimhavenky05?tab=repositories&q=snarOS) &nbsp; · &nbsp; [All repositories](https://github.com/narsimhavenky05?tab=repositories) &nbsp; · [Explore snarOS website](https://snaros.com/)
 
 ## Languages & tools
 
