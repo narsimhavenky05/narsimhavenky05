@@ -17,10 +17,10 @@ I started with a 512-byte boot sector. My first visible result was `Hello from s
 
 `C`  `x86 Assembly`  `Python`  `TypeScript`  `JavaScript`  `SQL`
 
-**Systems** &nbsp; NASM · GCC · Make · QEMU · GDB · Linux  
-**Web & backend** &nbsp; Node.js · NestJS · React · Git . HTML5 . CSS3 . Python . shell scripting
-**Database & Storage**  &nbsp; SQL .
-**Tools & Platforms** &nbsp; GIT . VSCODE . Linux
+- **Systems** &nbsp; NASM · GCC · Make · QEMU · GDB · Linux 
+- **Web & backend** &nbsp; Node.js · NestJS · React · Git . HTML5 . CSS3 . Python . shell scripting
+- **Database & Storage**  &nbsp; SQL .
+- **Tools & Platforms** &nbsp; GIT . VSCODE . Linux . EXCEL
 
 ---
 
