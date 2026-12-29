@@ -18,11 +18,13 @@ I started with a 512-byte boot sector. My first visible result was `Hello from s
 `C`  `x86 Assembly`  `Python`  `TypeScript`  `JavaScript`  `SQL`
 
 **Systems** &nbsp; NASM · GCC · Make · QEMU · GDB · Linux  
-**Web & backend** &nbsp; Node.js · NestJS · React · Git
+**Web & backend** &nbsp; Node.js · NestJS · React · Git . HTML5 . CSS3 . Python . shell scripting
+**Database & Storage**  &nbsp; SQL .
+**Tools & Platforms** &nbsp; GIT . VSCODE . Linux
 
 ---
 
-**Open to backend developer roles.** I’m especially interested in building audit trails that let teams trace a pharmaceutical sample from receipt to its final handoff.
+**Open to backend developer roles or any programming language developer.** I’m especially interested in coding.
 
 <!--
 **narsimhavenky05/narsimhavenky05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
