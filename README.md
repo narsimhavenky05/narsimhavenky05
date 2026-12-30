@@ -26,6 +26,8 @@ I started with a 512-byte boot sector. My first visible result was `Hello from s
 
 **Open to backend developer roles or any programming language developer.** I’m especially interested in coding.
 
+![Visitors](https://visitor-badge.laobi.icu/badge?page_id=narsimhavenky05.snarOS_operating_system)
+
 <!--
 **narsimhavenky05/narsimhavenky05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
