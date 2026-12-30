@@ -21,6 +21,9 @@ I started with a 512-byte boot sector. My first visible result was `Hello from s
 - **Web & backend** &nbsp; Node.js · NestJS · React · Git . HTML5 . CSS3 . Python . shell scripting
 - **Database & Storage**  &nbsp; SQL .
 - **Tools & Platforms** &nbsp; GIT . VSCODE . Linux . EXCEL
+- ![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python)
+- ![Java](https://img.shields.io/badge/Java-21-orange?logo=openjdk)
+- ![Status](https://img.shields.io/badge/Status-Active-brightgreen)
 
 ---
 
