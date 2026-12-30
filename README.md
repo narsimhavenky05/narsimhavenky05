@@ -11,7 +11,7 @@ I started with a 512-byte boot sector. My first visible result was `Hello from s
 - **Display** — Call C from assembly and write text directly to VGA memory.
 - **Scheduling** — Save the running task’s CPU state and resume another task on interrupt return.
 
- https://img.shields.io/badge/github-repo-blue?logo=github [Explore snarOS repositories→](https://github.com/narsimhavenky05?tab=repositories&q=snarOS) &nbsp; · &nbsp; [All repositories](https://github.com/narsimhavenky05?tab=repositories) &nbsp; · [Explore snarOS website](https://snaros.com/)
+ [Explore snarOS repositories→](https://github.com/narsimhavenky05?tab=repositories&q=snarOS) &nbsp; · &nbsp; [All repositories](https://github.com/narsimhavenky05?tab=repositories) &nbsp; · [Explore snarOS website](https://snaros.com/)
 
 ## Languages & tools
 
@@ -21,9 +21,6 @@ I started with a 512-byte boot sector. My first visible result was `Hello from s
 - **Web & backend** &nbsp; Node.js · NestJS · React · Git . HTML5 . CSS3 . Python . shell scripting
 - **Database & Storage**  &nbsp; SQL .
 - **Tools & Platforms** &nbsp; GIT . VSCODE . Linux . EXCEL
-- ![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python)
-- ![Java](https://img.shields.io/badge/Java-21-orange?logo=openjdk)
-- ![Status](https://img.shields.io/badge/Status-Active-brightgreen)
 
 ---
 
