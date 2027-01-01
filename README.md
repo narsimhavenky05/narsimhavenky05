@@ -1,45 +1,28 @@
 <img src="./profile-header.svg" width="100%" alt="Sargam Narsimha Rao — Systems programming and backend development, Hyderabad, India">
 
-I’m **Sargam Narsimha Rao**, a self-taught developer based in Hyderabad, India. I build operating system components and developer tools. I’m open to **backend and software developer roles**.
+I'm Narsimha, a self-taught programmer from Hyderabad. I studied commerce and learned to code alongside my day job. These days, most of my coding time goes into [snarOS](https://github.com/narsimhavenky05/snarOS_operating_system).
 
-[Explore my projects](#selected-projects) · [Read the snarOS handbook](https://snaros.com/#handbook) · [Browse all repositories](https://github.com/narsimhavenky05?tab=repositories)
+## How snarOS started
 
-## [snarOS](https://github.com/narsimhavenky05/snarOS_operating_system) · An operating system from scratch
+I wanted to know what happens between pressing the power button and seeing something on the screen. So I wrote a 512-byte boot sector in assembly and a small kernel in C. One of the first things I got it to print in QEMU was `Hello from snarOS Kernel!`
 
-My first milestone was getting `Hello from snarOS Kernel!` on screen with a 512-byte boot sector and a small C kernel. Today, the 64-bit kernel boots through UEFI in QEMU, runs user programs in separate address spaces and saves files across restarts on a virtual FAT32 disk.
+Back then, printing a letter meant writing directly to VGA memory at `0xB8000`. I've since moved from 32-bit BIOS boot to 64-bit UEFI. Now I can boot snarOS, write a file, restart the virtual machine and read it back.
 
-In the **snarOS shell**, type `his` and press Tab to complete `history`. The same editor can complete filenames by asking the filesystem which entries match what you typed. That small interaction connects the keyboard driver, line editor and storage code.
+Lately I've been working on the shell. Here's a small example of how Tab completion works. If the only matches are `notes.txt` and `novel.txt`, pressing Tab after `cat n` gets you as far as `cat no`. After that, it's up to you.
 
-- **Kernel** · C and x86-64 assembly, virtual memory, timer-driven scheduling and system calls.
-- **Testing** · Automated builds, binary checks, hosted tests and QEMU boot and fault scenarios.
-- **Status** · Experimental. The [desktop simulator](https://snaros.com/future-desktop.html) is a browser preview of the design I’m working toward. The kernel currently uses a text console.
+I keep [a development journal](https://snaros.com/#devlog) and [a handbook](https://snaros.com/#handbook) as I go. The kernel still runs in a text console. The [desktop you can try in your browser](https://snaros.com/future-desktop.html) is my sketch of where I'd like to take it.
 
-[Kernel source](https://github.com/narsimhavenky05/snarOS_operating_system) · [Development roadmap](https://snaros.com/#roadmap) · [Shell examples](https://github.com/narsimhavenky05/snarOS_operating_system/blob/main/docs/phase52-55-shell.md) · [Website source](https://github.com/narsimhavenky05/snarOS)
+## Other things I'm building
 
-## Selected projects
+- [snarMarkets](https://github.com/narsimhavenky05/snarMarkets) started as [one stock card](https://narsimhavenky05.github.io/snarMarkets/learning/01-stock-card/) while I was learning JavaScript. It grew into [a dashboard](https://narsimhavenky05.github.io/snarMarkets/) with charts, a screener and a watchlist. The built-in prices are sample data.
+- [snarDoctor](https://github.com/narsimhavenky05/snarDoctor) checks whether you have the tools, files and environment variables a project needs before you try to run it.
+- [snarAgent](https://github.com/narsimhavenky05/snarAgent) lets you preview a sequence of text edits, like trimming spaces and removing duplicate lines, before applying them locally.
+- [Software Engineering Handbook](https://narsimhavenky05.github.io/snarSoftware-Handbook/) is where I organise programming notes by role. Here's the [source](https://github.com/narsimhavenky05/snarSoftware-Handbook).
 
-| Project | What you can try |
-| --- | --- |
-| [snarDoctor](https://github.com/narsimhavenky05/snarDoctor) | Define prerequisites in `snardoctor.toml`, then use the Python CLI to check for missing tools, files and environment variables before starting a project. |
-| [snarAgent](https://github.com/narsimhavenky05/snarAgent) | Preview a rule-based plan to clean up text and remove duplicate lines. Approve it to run locally in the browser or Node.js CLI. |
-| [snarMarkets](https://github.com/narsimhavenky05/snarMarkets) | [Open the dashboard](https://narsimhavenky05.github.io/snarMarkets/) to screen Indian equities, explore charts and test a watchlist with sample data or imported CSV quotes. |
-| [Software Engineering Handbook](https://github.com/narsimhavenky05/snarSoftware-Handbook) | [Browse the guides](https://narsimhavenky05.github.io/snarSoftware-Handbook/) by engineering role, from backend development to site reliability. |
+I also have a few small Node.js experiments in progress. I'm working on workflow ordering in [snarFlow](https://github.com/narsimhavenky05/snarFlow), pipeline validation in [snarForge](https://github.com/narsimhavenky05/snarForge), resource planning in [snarCloud](https://github.com/narsimhavenky05/snarCloud) and inventory tracking in [snarERP](https://github.com/narsimhavenky05/snarERP).
 
-### Early prototypes
+---
 
-These four Node.js projects each focus on one problem. To try one, clone its repository and run `npm test` with Node.js 22 or later.
+I'm looking for a backend or software developer role. I work with Python, JavaScript, TypeScript, Node.js and SQL. For snarOS, I use C, assembly, GCC, GDB and QEMU.
 
-- [snarFlow](https://github.com/narsimhavenky05/snarFlow) orders workflow steps so prerequisites run first.
-- [snarForge](https://github.com/narsimhavenky05/snarForge) validates pipeline definitions before execution.
-- [snarCloud](https://github.com/narsimhavenky05/snarCloud) compares current and desired resource states to plan changes.
-- [snarERP](https://github.com/narsimhavenky05/snarERP) records inventory movements in a ledger.
-
-## Languages and tools
-
-**Systems** · C, x86 assembly, NASM, GCC, Make, GDB, QEMU  
-**Backend and web** · Python, TypeScript, JavaScript, SQL, Node.js, NestJS, React  
-**Development** · Linux, Bash, Git, GitHub Actions
-
-## Contribute
-
-A good first contribution is a reproducible test case. If a setup check gives the wrong result, [open a snarDoctor issue](https://github.com/narsimhavenky05/snarDoctor/issues) with your operating system, tool versions, expected result and actual output. Please remove secrets and private paths from logs.
+If you try one of my projects and get stuck, feel free to open an issue in that repo. Even knowing which step was confusing helps me improve the docs.
