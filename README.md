@@ -1,45 +1,45 @@
-## Hi there 👋
 <img src="./profile-header.svg" width="100%" alt="Sargam Narsimha Rao — Systems programming and backend development, Hyderabad, India">
 
-I’m building **snarOS** from scratch to understand how a computer goes from powering on to running multiple tasks. I also work with Python, TypeScript and SQL.
+I’m **Sargam Narsimha Rao**, a self-taught developer based in Hyderabad, India. I build operating system components and developer tools. I’m open to **backend and software developer roles**.
 
-## snarOS · Independent x86 operating system
+[Explore my projects](#selected-projects) · [Read the snarOS handbook](https://snaros.com/#handbook) · [Browse all repositories](https://github.com/narsimhavenky05?tab=repositories)
 
-I started with a 512-byte boot sector. My first visible result was `Hello from snarOS Kernel!` on the QEMU screen. Today, the kernel can switch between tasks on a timer interrupt.
+## [snarOS](https://github.com/narsimhavenky05/snarOS_operating_system) · An operating system from scratch
 
-- **Boot** — Load the kernel from disk and enter 32-bit protected mode.
-- **Display** — Call C from assembly and write text directly to VGA memory.
-- **Scheduling** — Save the running task’s CPU state and resume another task on interrupt return.
+My first milestone was getting `Hello from snarOS Kernel!` on screen with a 512-byte boot sector and a small C kernel. Today, the 64-bit kernel boots through UEFI in QEMU, runs user programs in separate address spaces and saves files across restarts on a virtual FAT32 disk.
 
- [Explore snarOS repositories→](https://github.com/narsimhavenky05?tab=repositories&q=snarOS) &nbsp; · &nbsp; [All repositories](https://github.com/narsimhavenky05?tab=repositories) &nbsp; · [Explore snarOS website](https://snaros.com/)
+In the **snarOS shell**, type `his` and press Tab to complete `history`. The same editor can complete filenames by asking the filesystem which entries match what you typed. That small interaction connects the keyboard driver, line editor and storage code.
 
-## Languages & tools
+- **Kernel** · C and x86-64 assembly, virtual memory, timer-driven scheduling and system calls.
+- **Testing** · Automated builds, binary checks, hosted tests and QEMU boot and fault scenarios.
+- **Status** · Experimental. The [desktop simulator](https://snaros.com/future-desktop.html) is a browser preview of the design I’m working toward. The kernel currently uses a text console.
 
-`C`  `x86 Assembly`  `Python`  `TypeScript`  `JavaScript`  `SQL`
+[Kernel source](https://github.com/narsimhavenky05/snarOS_operating_system) · [Development roadmap](https://snaros.com/#roadmap) · [Shell examples](https://github.com/narsimhavenky05/snarOS_operating_system/blob/main/docs/phase52-55-shell.md) · [Website source](https://github.com/narsimhavenky05/snarOS)
 
-- **Systems** &nbsp; NASM · GCC · Make · QEMU · GDB · Linux 
-- **Web & backend** &nbsp; Node.js · NestJS · React · Git . HTML5 . CSS3 . Python . shell scripting
-- **Database & Storage**  &nbsp; SQL .
-- **Tools & Platforms** &nbsp; GIT . VSCODE . Linux . EXCEL
+## Selected projects
 
----
+| Project | What you can try |
+| --- | --- |
+| [snarDoctor](https://github.com/narsimhavenky05/snarDoctor) | Define prerequisites in `snardoctor.toml`, then use the Python CLI to check for missing tools, files and environment variables before starting a project. |
+| [snarAgent](https://github.com/narsimhavenky05/snarAgent) | Preview a rule-based plan to clean up text and remove duplicate lines. Approve it to run locally in the browser or Node.js CLI. |
+| [snarMarkets](https://github.com/narsimhavenky05/snarMarkets) | [Open the dashboard](https://narsimhavenky05.github.io/snarMarkets/) to screen Indian equities, explore charts and test a watchlist with sample data or imported CSV quotes. |
+| [Software Engineering Handbook](https://github.com/narsimhavenky05/snarSoftware-Handbook) | [Browse the guides](https://narsimhavenky05.github.io/snarSoftware-Handbook/) by engineering role, from backend development to site reliability. |
 
-**Open to backend developer roles or any programming language developer.** I’m especially interested in coding.
+### Early prototypes
 
-![Visitors](https://visitor-badge.laobi.icu/badge?page_id=narsimhavenky05.snarOS_operating_system)
-![Last Commit](https://img.shields.io/github/last-commit/narsimhavenky05/snarOS_operating_system)
+These four Node.js projects each focus on one problem. To try one, clone its repository and run `npm test` with Node.js 22 or later.
 
-<!--
-**narsimhavenky05/narsimhavenky05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- [snarFlow](https://github.com/narsimhavenky05/snarFlow) orders workflow steps so prerequisites run first.
+- [snarForge](https://github.com/narsimhavenky05/snarForge) validates pipeline definitions before execution.
+- [snarCloud](https://github.com/narsimhavenky05/snarCloud) compares current and desired resource states to plan changes.
+- [snarERP](https://github.com/narsimhavenky05/snarERP) records inventory movements in a ledger.
 
-Here are some ideas to get you started:
+## Languages and tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Systems** · C, x86 assembly, NASM, GCC, Make, GDB, QEMU  
+**Backend and web** · Python, TypeScript, JavaScript, SQL, Node.js, NestJS, React  
+**Development** · Linux, Bash, Git, GitHub Actions
+
+## Contribute
+
+A good first contribution is a reproducible test case. If a setup check gives the wrong result, [open a snarDoctor issue](https://github.com/narsimhavenky05/snarDoctor/issues) with your operating system, tool versions, expected result and actual output. Please remove secrets and private paths from logs.
